@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  display: flex;
+  background: #111;
+  color: white;
+}
+
+.sidebar {
+  width: 220px;
+  background: black;
+  height: 100vh;
+  padding: 20px;
+  position: fixed;
+}
+
+.logo {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.sidebar a {
+  display: block;
+  padding: 10px;
+  margin: 10px 0;
+  background: gold;
+  color: black;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.main {
+  margin-left: 240px;
+  padding: 20px;
+  width: 100%;
+}
+
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+}
+
+.hero img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.cars {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #222;
+  padding: 10px;
+  border-radius: 10px;
+  width: 200px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+button {
+  background: gold;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 10px;
+}
+
+input, textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+.form-car-img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}

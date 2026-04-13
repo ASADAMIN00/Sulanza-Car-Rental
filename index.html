@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sulanza Cars - Dubai</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+  <img src="logo.jpg" class="logo">
+
+  <a onclick="showPage('home')">Home</a>
+  <a onclick="showPage('cars')">Car Categories</a>
+  <a onclick="showPage('about')">About Us</a>
+  <a onclick="showPage('form')">Customer Form</a>
+</div>
+
+<!-- Main Content -->
+<div class="main">
+
+  <!-- HOME -->
+  <section id="home" class="page active">
+    <h1>Welcome to Sulanza Cars Dubai</h1>
+    <p>We provide luxury and economy cars for rent in Dubai at affordable prices.</p>
+
+    <div class="hero">
+      <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" />
+    </div>
+
+    <div class="info">
+      <h2>Why Choose Us?</h2>
+      <ul>
+        <li>Luxury & Economy Cars</li>
+        <li>24/7 Support</li>
+        <li>Affordable Pricing</li>
+        <li>Easy Booking Process</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CAR CATEGORIES -->
+  <section id="cars" class="page">
+    <h1>Our Cars</h1>
+
+    <h2>Luxury Cars</h2>
+    <div class="cars">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c">
+        <h3>Lamborghini</h3>
+        <p>$500/day</p>
+        <button onclick="bookCar('Lamborghini')">Book Now</button>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1542362567-b07e54358753">
+        <h3>Ferrari</h3>
+        <p>$600/day</p>
+        <button onclick="bookCar('Ferrari')">Book Now</button>
+      </div>
+    </div>
+
+    <h2>Normal Cars</h2>
+    <div class="cars">
+      <div class="card">
+        <img src="https://www.dubicars.com/images/fc2cea/wf_1300x760/alain-class-motors-dubai/678901ff-92c5-4847-b56e-9d507d306459.jpg">
+        <h3>Audi R8</h3>
+        <p>$550/day</p>
+        <button onclick="bookCar('Audi R8')">Book Now</button>
+      </div>
+
+      <div class="card">
+        <img src="https://dhihk6wcjzylk.cloudfront.net/wp-content/uploads/2023/04/honda-civic-exterior-2-new.jpg">
+        <h3>Honda Civic</h3>
+        <p>$200/day</p>
+        <button onclick="bookCar('Honda Civic')">Book Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="page">
+    <h1>About Us</h1>
+    <p>Sulanza Cars is a premium car rental company in Dubai offering top-class vehicles for rent
+        for more details contant on whatsapp 0306-9499361.</p>
+
+         <div class="hero">
+      <img src="https://blog.sothebysrealty.co.uk/hubfs/Imported_Blog_Media/lam-jpg.jpg" />
+    </div>
+
+  </section>
+   
+  <!-- FORM -->
+  <section id="form" class="page">
+    <h1>Booking Form</h1>
+
+    <img id="selectedCarImage" class="form-car-img">
+
+    <form id="bookingForm">
+      <input type="text" id="name" placeholder="Customer Name" required>
+      <input type="text" id="nic" placeholder="NIC Number" required>
+      <input type="file" id="nicPic" required>
+      <input type="text" id="phone" placeholder="Phone Number" required>
+      <textarea id="address" placeholder="Home Address" required></textarea>
+
+      <button type="submit">Submit Booking</button>
+    </form>
+  </section>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
